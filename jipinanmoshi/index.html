@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品按摩师_上门推拿理疗师_专业中式按摩养生服务</title>
+<meta name="description" content="极品按摩师团队提供专业上门推拿、中式指压、经络调理与肩颈腰背理疗服务，持证技师贴心手法，预约便捷，舒缓疲劳重获轻松。">
+<meta name="keywords" content="极品按摩师,上门推拿,中式按摩,经络调理,肩颈理疗">
+<meta name="author" content="极品按摩师">
+<meta property="og:title" content="极品按摩师_上门推拿理疗师_专业中式按摩养生服务">
+<meta property="og:description" content="持证推拿技师、经络调理、上门服务，极品按摩师让你的身体重新轻盈起来。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6e6a;
+  --brand-dark:#0a4f4c;
+  --brand-light:#e3f2f0;
+  --accent:#d98324;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b2a;
+  --ink-soft:#4c605e;
+  --line:#d7e3e1;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,110,106,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.15em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#3fa39b);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(15,110,106,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.site-nav a{
+  padding:.3rem 0;color:var(--ink-soft);font-weight:500;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;white-space:nowrap;transition:background .2s,transform .2s;
+}
+.header-cta:hover,.header-cta:focus-visible{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0a4f4c 0%,#0f6e6a 55%,#2b8f87 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.4rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.7rem}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#dff1ef;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .85rem;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c0741c;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(4,40,38,.4)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;font-size:.82rem;
+  background:linear-gradient(transparent,rgba(5,35,33,.82));color:#eaf7f5;
+}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--card)}
+
+/* feature grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcd8}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .icon{
+  width:2.5rem;height:2.5rem;border-radius:10px;background:var(--brand-light);color:var(--brand);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;
+}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus-visible{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  padding:.6rem 1.1rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover,.search-box button:focus-visible{background:var(--brand-dark)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* staff grid */
+.staff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.staff{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.staff:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.staff img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.staff-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.staff-body h3{margin-bottom:.25rem}
+.staff-role{color:var(--accent);font-size:.85rem;font-weight:600;margin-bottom:.5rem}
+.staff-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:0 0 .9rem}
+.tags li{background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;padding:.18rem .6rem;border-radius:999px}
+.staff-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.84rem;cursor:pointer;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a35c0c}
+.mini-btn.liked{background:#fdeaea;border-color:#e06969;color:#b23333}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;padding-top:2.6rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:1rem;left:1.3rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:var(--radius);padding:2rem 1.4rem;text-align:center;
+}
+.stat-num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:#ffe4c4}
+.stat-label{font-size:.9rem;color:#d7efec}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:62rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:none;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-btn:hover{color:var(--brand)}
+.faq-btn .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex-shrink:0}
+.faq-btn[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-panel{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-panel.open{display:block}
+
+/* about / quote */
+.quote-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.quote-card{
+  background:var(--card);border-left:4px solid var(--accent);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.quote-card blockquote{margin:0 0 .8rem;font-size:1.02rem;color:var(--ink)}
+.quote-card cite{font-style:normal;font-size:.86rem;color:var(--ink-soft)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.contact-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.contact-list strong{color:var(--ink);display:block}
+.contact-form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.form-row{display:grid;gap:.35rem;margin-bottom:1rem}
+.form-row label{font-size:.88rem;font-weight:600;color:var(--ink)}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.form-row textarea{min-height:92px;resize:vertical}
+.form-row input:focus-visible,.form-row textarea:focus-visible,.form-row select:focus-visible{
+  outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);
+}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin:.4rem 0 0}
+
+/* footer */
+.site-footer{background:#0a2f2d;color:#c9e0dd;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:1rem;color:#fff;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c9c5}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb3af;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(15,110,106,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(8,32,30,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:100;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.modal-card h3{color:var(--brand-dark)}
+.modal-card p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:none;background:var(--brand-light);color:var(--brand-dark);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0}
+  .quote-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 0;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  .site-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative;flex-wrap:wrap;gap:.6rem}
+  .header-cta{display:none}
+  section{padding:2.6rem 0}
+  .stats{padding:1.4rem 1rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:.4rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HealthAndBeautyBusiness",
+  "name":"极品按摩师",
+  "description":"极品按摩师提供上门推拿、中式指压、经络调理与肩颈腰背理疗服务，持证技师一对一贴心手法。",
+  "areaServed":"全国主要城市",
+  "serviceType":["上门推拿","中式按摩","经络调理","肩颈理疗","腰背康复"],
+  "priceRange":"¥¥",
+  "url":"https://www.jipinmassage.example/",
+  "openingHours":"Mo-Su 09:00-23:00",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"2860"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="极品按摩师首页">
+      <span class="logo-mark" aria-hidden="true">极</span>极品按摩师
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#team">技师团队</a></li>
+        <li><a href="#process">预约流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">立即预约</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#ffd9a8;font-weight:700;letter-spacing:.12em;font-size:.82rem;margin-bottom:.6rem">专业中式推拿 · 上门服务</p>
+        <h1>极品按摩师，让紧绷的身体重新学会放松</h1>
+        <p class="lead">极品按摩师是一支专注中式推拿与经络调理的持证技师团队。我们以稳定、专业、可预期的手法，帮你缓解久坐带来的肩颈僵硬、腰背酸痛与入睡困难，在熟悉的居家环境里完成一次高质量的理疗体验。</p>
+        <ul class="hero-badges">
+          <li>持证技师一对一</li>
+          <li>标准化经络手法</li>
+          <li>自带床品与用品</li>
+          <li>晚间时段可预约</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#team">查看技师团队</a>
+          <a class="btn btn-ghost" href="#services">了解服务项目</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=80" alt="极品按摩师在安静居室中为客人进行肩颈推拿理疗" loading="lazy">
+        <figcaption>肩颈推拿 · 居家场景 · 46℃热敷配合经络按压</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">服务项目</p>
+        <h2>六类核心方案，覆盖日常疲劳到运动恢复</h2>
+        <p>极品按摩师的每一套方案都围绕同一套手法逻辑展开：先以热敷与推抚放松表层肌群，再通过指压与揉捏处理深层紧张点，最后用舒缓手法帮助身体回到平稳状态。你可以根据自身情况自由组合。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">颈</div>
+          <h3>肩颈深度放松</h3>
+          <p>针对长期伏案的斜方肌紧张与颈后僵硬，采用肩井、风池等部位的指压与牵伸，改善低头族的沉重感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">腰</div>
+          <h3>腰背经络调理</h3>
+          <p>沿膀胱经与督脉走向进行推、揉、按、拨，缓解腰部久坐酸胀，适合上班族与产后恢复人群。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">足</div>
+          <h3>足底反射推拿</h3>
+          <p>通过足底反射区按压与小腿放松，帮助改善下肢沉重与睡眠质量，晚间时段体验更佳。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">运</div>
+          <h3>运动后肌群恢复</h3>
+          <p>面向跑步、骑行与健身人群，侧重腿部与背部肌筋膜释放，有助于缩短运动后的恢复周期。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">头</div>
+          <h3>头部舒缓理疗</h3>
+          <p>轻柔头部按摩配合太阳穴与枕下肌群处理，缓解紧张性头痛与注意力涣散，适合高压工作节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">眠</div>
+          <h3>助眠放松组合</h3>
+          <p>热敷、背部舒缓与头颈放松的组合流程，节奏缓慢，帮助身体从紧绷状态过渡到可入睡的松弛状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">技师团队</p>
+        <h2>挑选一位与你节奏合拍的极品按摩师</h2>
+        <p>下表的每位技师均通过手法考核与背景核验，擅长方向不同。你可以用搜索框按姓名或专长筛选，也可以点击收藏，方便下次直接匹配。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <input type="search" id="staffSearch" placeholder="搜索技师姓名或专长，如 肩颈 / 经络" aria-label="搜索技师">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="filters" role="group" aria-label="按专长筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="肩颈" aria-pressed="false">肩颈</button>
+          <button class="filter-btn" data-filter="腰背" aria-pressed="false">腰背</button>
+          <button class="filter-btn" data-filter="足疗" aria-pressed="false">足疗</button>
+          <button class="filter-btn" data-filter="运动" aria-pressed="false">运动恢复</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 位技师可预约</p>
+
+      <div class="staff-grid" id="staffGrid">
+
+        <article class="staff" data-tags="肩颈 腰背 经络">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="技师林师傅正在为客人进行肩颈指压推拿" loading="lazy">
+          <div class="staff-body">
+            <h3>林师傅</h3>
+            <p class="staff-role">资深中式推拿技师 · 从业 12 年</p>
+            <ul class="tags"><li>肩颈</li><li>腰背</li><li>经络</li></ul>
+            <p>擅长处理伏案人群的斜方肌紧张与颈椎僵硬，手法沉稳有穿透力，节奏清晰，重压后善于用舒缓手法收尾。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="林师傅" data-special="肩颈推拿">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="staff" data-tags="腰背 运动 经络">
+          <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80" alt="技师周师傅在理疗床上做腰背经络调理手法" loading="lazy">
+          <div class="staff-body">
+            <h3>周师傅</h3>
+            <p class="staff-role">运动恢复方向 · 从业 9 年</p>
+            <ul class="tags"><li>腰背</li><li>运动</li><li>经络</li></ul>
+            <p>专注肌筋膜释放，擅长处理跑后与健身后的腿部、臀腿及背部酸痛，力度可调，适合有训练习惯的客人。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="周师傅" data-special="腰背运动恢复">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="staff" data-tags="足疗 腰背">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80" alt="技师陈师傅进行足底反射区推拿与小图放松" loading="lazy">
+          <div class="staff-body">
+            <h3>陈师傅</h3>
+            <p class="staff-role">足底反射推拿 · 从业 8 年</p>
+            <ul class="tags"><li>足疗</li><li>腰背</li></ul>
+            <p>足底反射区手法细腻，注重温度与节奏，配合小腿放松，适合久站人群与睡前放松体验。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">74</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="陈师傅" data-special="足底推拿">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="staff" data-tags="肩颈 运动">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" alt="技师苏师傅为客人进行头颈与肩部放松理疗" loading="lazy">
+          <div class="staff-body">
+            <h3>苏师傅</h3>
+            <p class="staff-role">头颈舒缓方向 · 从业 10 年</p>
+            <ul class="tags"><li>肩颈</li><li>运动</li></ul>
+            <p>擅长头部、颈后与肩部一体放松，手法轻中带深，适合高压工作后需要安静放空的客人。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">112</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="苏师傅" data-special="头颈舒缓">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="staff" data-tags="腰背 经络 足疗">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="技师吴师傅使用热敷配合经络按压手法" loading="lazy">
+          <div class="staff-body">
+            <h3>吴师傅</h3>
+            <p class="staff-role">经络调理方向 · 从业 11 年</p>
+            <ul class="tags"><li>腰背</li><li>经络</li><li>足疗</li></ul>
+            <p>熟悉督脉与膀胱经走向，重视热敷与手法配合，力度分层，适合长期腰背酸胀的客人。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">88</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="吴师傅" data-special="经络调理">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="staff" data-tags="肩颈 足疗 运动">
+          <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=800&q=80" alt="技师何师傅在居家环境中为客人做全套放松推拿" loading="lazy">
+          <div class="staff-body">
+            <h3>何师傅</h3>
+            <p class="staff-role">综合放松方案 · 从业 7 年</p>
+            <ul class="tags"><li>肩颈</li><li>足疗</li><li>运动</li></ul>
+            <p>综合型技师，沟通细致，能根据客人现场反馈实时调整力度，适合首次体验上门推拿的客人。</p>
+            <div class="staff-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> <span class="like-count">63</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏技师</button>
+              <button class="mini-btn copy-btn" type="button" data-name="何师傅" data-special="综合放松">复制预约链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">预约流程</p>
+        <h2>四步完成一次安心的上门推拿</h2>
+        <p>极品按摩师把流程做得尽量简单：你只需要说明身体哪里不舒服、希望什么时间段，其余的准备由技师完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>说明需求</h3>
+          <p>通过电话或表单告知不适部位、力度偏好与方便时间，我们会匹配风格合适的技师。</p>
+        </div>
+        <div class="step">
+          <h3>确认技师</h3>
+          <p>查看技师资料与擅长方向，确认预约时段，技师会在出发前与您再次联系。</p>
+        </div>
+        <div class="step">
+          <h3>上门理疗</h3>
+          <p>技师自带一次性床品、按摩巾与热敷用品，进门更衣、铺设、消杀，流程规范不打扰。</p>
+        </div>
+        <div class="step">
+          <h3>反馈跟进</h3>
+          <p>服务结束后可反馈手法感受，我们会记录你的偏好，下次预约更快匹配到合拍的极品按摩师。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">服务口碑</p>
+        <h2>被信任的数字</h2>
+      </div>
+      <div class="stats">
+        <div><div class="stat-num">12,600+</div><div class="stat-label">累计上门服务人次</div></div>
+        <div><div class="stat-num">4.9</div><div class="stat-label">综合满意度评分</div></div>
+        <div><div class="stat-num">48%</div><div class="stat-label">老客复购占比</div></div>
+        <div><div class="stat-num">9:00–23:00</div><div class="stat-label">每日可预约时段</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap quote-grid">
+      <div>
+        <p class="eyebrow" style="color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.82rem">关于我们</p>
+        <h2>我们相信，好手法来自持续的克制与训练</h2>
+        <p>极品按摩师的培训体系强调三件事：读懂身体、控制力度、尊重边界。每位技师入职前需完成手法考核与背景核验，入职后每月参加复训与案例复盘，记录典型客人反馈以优化流程。</p>
+        <p>我们不做夸大宣传，也不承诺无法实现的“一次见效”。推拿按摩的价值在于持续、规律、可感知的放松与改善，这需要技师的专业判断，也需要客人的坦诚沟通。你可以随时在服务过程中提出力度调整，我们会第一时间响应。</p>
+        <p>在选择上门服务时，安全与卫生是前提。极品按摩师坚持使用一次性床品、消毒毛巾，技师上门前后清洁手部，用品一客一换，让你在自己家中也能获得安心体验。</p>
+      </div>
+      <div class="quote-card">
+        <blockquote>“第一次尝试上门推拿，林师傅进门先问了我平时哪里最僵，手法重的地方会提前告知，结束后脖子轻松很多，第二天照样能正常上班。”</blockquote>
+        <cite>—— 李女士，产品经理，已预约 6 次</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>预约前你可能会想了解的事</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">上门推拿需要我准备什么？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>你只需准备一处安静、可放置折叠理疗床的空间，约 1.8 米见方的空地即可。床品、按摩巾、热敷用品与一次性用品均由技师携带。如对精油或热敷温度有特别要求，请提前告知。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">力度会不会太轻或太重？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>技师会在开始前确认你的力度偏好，并在过程中多次询问感受。极品按摩师的手法讲究分层递进，初期以放松为主，深层处理前会提前说明。任何阶段你都可以要求调整。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">哪些情况不适合做推拿？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>皮肤破损、急性期软组织损伤、发热、疑似骨折或血栓、妊娠早期等情况不建议进行推拿。若有慢性病或近期手术史，请在预约时主动说明，技师会据此判断是否适合服务。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">技师资质如何核验？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>所有技师需提供相关职业技能证明并通过内部手法考核，同时完成身份与背景核验。每次服务前，预约信息中会显示技师姓名、从业年限与擅长方向，便于你核对。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">可以指定常约的技师吗？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>可以。在技师卡片点击“收藏技师”后，下次预约时可在备注中填写姓名，我们会优先为你安排。若该时段技师已满，客服会推荐手法风格接近的替代方案。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">预约后可以改期或取消吗？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel"><p>服务开始前 4 小时可免费改期或取消，之后如有变动请尽快电话联系客服，我们会尽量协调。技师出发后的临时取消可能会产生少量上门成本，具体以客服沟通为准。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">联系我们</p>
+        <h2>把疲惫交给专业，把时间还给自己</h2>
+        <p>告诉我们你的不适部位与方便时间，客服会在 30 分钟内回复，为你匹配最合适的极品按摩师。</p>
+      </div>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li><span aria-hidden="true">📞</span><div><strong>预约热线</strong>400-820-6688（每日 9:00–23:00）</div></li>
+          <li><span aria-hidden="true">💬</span><div><strong>在线咨询</strong>支持微信与短信预约，备注身体情况可加快匹配</div></li>
+          <li><span aria-hidden="true">📍</span><div><strong>服务范围</strong>覆盖主要城区，30 公里内上门，跨区需提前一天预约</div></li>
+          <li><span aria-hidden="true">🕘</span><div><strong>营业时间</strong>周一至周日 9:00–23:00，晚间时段建议提前预约</div></li>
+          <li><span aria-hidden="true">🛡️</span><div><strong>服务保障</strong>技师实名认证、用品一客一换、服务不满意可申请补时</div></li>
+        </ul>
+        <form class="contact-form" id="bookForm" novalidate>
+          <h3>快速预约表单</h3>
+          <div class="form-row">
+            <label for="fname">称呼</label>
+            <input type="text" id="fname" name="fname" placeholder="如：王先生" required>
+          </div>
+          <div class="form-row">
+            <label for="fphone">联系电话</label>
+            <input type="tel" id="fphone" name="fphone" placeholder="用于确认上门时间" required>
+          </div>
+          <div class="form-row">
+            <label for="fservice">需要的项目</label>
+            <select id="fservice" name="fservice">
+              <option>肩颈深度放松</option>
+              <option>腰背经络调理</option>
+              <option>足底反射推拿</option>
+              <option>运动后肌群恢复</option>
+              <option>头部舒缓理疗</option>
+              <option>助眠放松组合</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="fnote">备注</label>
+            <textarea id="fnote" name="fnote" placeholder="例如：希望晚上 8 点后，力度中等，重点处理左侧肩颈"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-note">提交后即视为同意客服通过电话与你确认时间。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>极品按摩师</h3>
+      <p>专注中式推拿、经络调理与上门理疗服务，用稳定专业的手法帮助都市人缓解疲劳、改善睡眠与日常不适。</p>
+    </div>
+    <div>
+      <h3>服务导航</h3>
+      <ul>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#team">技师团队</a></li>
+        <li><a href="#process">预约流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>常见项目</h3>
+      <ul>
+        <li>肩颈推拿放松</li>
+        <li>腰背经络调理</li>
+        <li>足底反射推拿</li>
+        <li>运动后恢复理疗</li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与保障</h3>
+      <ul>
+        <li>热线：400-820-6688</li>
+        <li>时间：每日 9:00–23:00</li>
+        <li>技师实名认证</li>
+        <li>用品一客一换</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 极品按摩师 版权所有</span>
+    <span>推拿按摩为保健服务，非医疗诊断与治疗，如有疾病请及时就医</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',String(!expanded));
+      var panel=btn.parentElement.nextElementSibling;
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count'),heart=btn.querySelector('.heart');
+      var n=parseInt(countEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',String(liked));
+      countEl.textContent=liked?n+1:n-1;
+      heart.textContent=liked?'♥':'♡';
+      showToast(liked?'已点赞，感谢你的认可':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!on));
+      btn.textContent=on?'收藏技师':'已收藏 ✓';
+      showToast(on?'已取消收藏':'已收藏技师，下次可优先匹配');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var name=btn.getAttribute('data-name'),sp=btn.getAttribute('data-special');
+      var link=location.origin+location.pathname+'#team';
+      var text='极品按摩师 · '+name+'（'+sp+'）预约链接：'+link;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('预约链接已复制到剪贴板');})
+        .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('预约链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('staffGrid');
+  var items=Array.prototype.slice.call(grid.querySelectorAll('.staff'));
+  var note=document.getElementById('resultNote');
+  var searchInput=document.getElementById('staffSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var tags=(item.getAttribute('data-tags')||'');
+      var text=item.textContent.toLowerCase();
+      var matchFilter=activeFilter==='all'||tags.indexOf(activeFilter)>-1;
+      var matchKw=!kw||text.indexOf(kw)>-1||tags.indexOf(kw)>-1;
+      var ok=matchFilter&&matchKw;
+      item.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var empty=grid.querySelector('.empty-state');
+    if(shown===0&&!empty){
+      empty=document.createElement('p');
+      empty.className='empty-state';
+      empty.textContent='没有匹配的技师，试试“肩颈”“腰背”“足疗”或清空搜索关键词。';
+      grid.appendChild(empty);
+    }else if(shown>0&&empty){
+      empty.remove();
+    }
+    note.textContent='共 '+shown+' 位技师可预约'+(activeFilter!=='all'?'（当前筛选：'+activeFilter+'）':'');
+  }
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 表单提交 */
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('fname').value.trim();
+    var phone=document.getElementById('fphone').value.trim();
+    if(!name||!phone){
+      showToast('请填写称呼与联系电话');
+      return;
+    }
+    showToast('预约信息已提交，客服将尽快与你联系');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  });
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal'),modalTitle=document.getElementById('modalTitle'),modalText=document.getElementById('modalText');
+  function openModal(title,text){modalTitle.textContent=title;modalText.textContent=text;modal.classList.add('open');}
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal){modal.classList.remove('open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){modal.classList.remove('open');}});
+
+  document.querySelectorAll('.step').forEach(function(step){
+    step.addEventListener('click',function(){
+      openModal('预约流程说明',step.querySelector('p').textContent);
+    });
+  });
+})();
+</script>
+</body>
+</html>
